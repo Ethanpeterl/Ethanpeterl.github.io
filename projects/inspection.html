@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A retrospective Chicago food inspection study comparing risk ranking and geographic reservation at matched weekly capacity.">
+  <title>Municipal Inspection Priority | Ethan Lefkowitz</title>
+  <link rel="canonical" href="https://ethanlefkowitz.com/projects/inspection.html">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/portfolio.css">
+  <link rel="stylesheet" href="../assets/case-evidence.css">
+  <script src="../assets/theme.js"></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell case-header">
+      <a class="wordmark" href="../index.html">Ethan Lefkowitz</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <button type="button" data-theme-toggle hidden>Theme</button>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <section class="case-hero" aria-labelledby="case-title">
+      <p class="case-breadcrumb"><a href="../index.html#projects">Selected work</a></p>
+      <p class="eyebrow">Decision science · Historical policy replay</p>
+      <h1 id="case-title">Municipal Inspection Priority</h1>
+      <p class="lede">At fixed inspection capacity, how much can risk ranking improve early detection, and what does geographic coverage cost?</p>
+      <div class="case-actions">
+        <a class="button" href="../demos/inspection.html">Explore the policy replay</a>
+      </div>
+    </section>
+
+    <div class="signal-row case-signals" aria-label="Study highlights">
+      <div class="signal"><strong>8,197</strong><span>visits in the 2025 holdout</span></div>
+      <div class="signal"><strong>2,069</strong><span>matched historical slots</span></div>
+      <div class="signal"><strong>+10.49</strong><span>recorded failures per 100 slots vs. chronology</span></div>
+    </div>
+
+    <section class="case-section" aria-labelledby="decision-heading">
+      <p class="section-label">Decision</p>
+      <h2 id="decision-heading">Test the ranking in shadow mode before it determines a route.</h2>
+      <div class="prose case-intro">
+        <p>At about 25% weekly capacity, the structured-plus-narrative model captured 691 recorded failures versus 474 under chronological ordering. It added 10.49 failures per 100 slots (95% four-week block interval +7.85 to +13.07). These are retrospective counts on the same observed visits.</p>
+      </div>
+      <figure class="surface measure case-chart">
+        <figcaption>
+          <strong>Recorded failures in the first 2,069 matched slots</strong>
+          <span>51 complete weeks in the 2025 holdout</span>
+        </figcaption>
+        <svg viewBox="0 0 640 255" role="img" aria-labelledby="yield-title yield-desc">
+          <title id="yield-title">Failure counts by historical ranking policy</title>
+          <desc id="yield-desc">Chronological order captured 474, recency captured 522, structured ranking captured 662, structured plus text captured 691, and full proportional reservation captured 627.</desc>
+          <line class="chart-gridline" x1="185" x2="185" y1="16" y2="215"/>
+          <line class="chart-gridline" x1="185" x2="585" y1="218" y2="218"/>
+          <g class="chart-label">
+            <text x="13" y="40">Chronological</text><text x="13" y="82">Recency</text>
+            <text x="13" y="124">Structured</text><text x="13" y="166">Structured + text</text>
+            <text x="13" y="208">Full reservation</text>
+          </g>
+          <rect class="chart-bar-comparator" x="185" y="26" width="270.86" height="18" rx="2"/>
+          <rect class="chart-bar-comparator" x="185" y="68" width="298.29" height="18" rx="2"/>
+          <rect class="chart-bar-comparator" x="185" y="110" width="378.29" height="18" rx="2"/>
+          <rect class="chart-bar" x="185" y="152" width="394.86" height="18" rx="2"/>
+          <rect class="chart-bar-reservation" x="185" y="194" width="358.29" height="18" rx="2"/>
+          <g class="chart-value">
+            <text x="465" y="40">474</text><text x="493" y="82">522</text>
+            <text x="573" y="124">662</text><text x="590" y="166">691</text>
+            <text x="553" y="208">627</text>
+          </g>
+          <g class="chart-ticks" text-anchor="middle">
+            <text x="185" y="241">0</text><text x="299.29" y="241">200</text><text x="413.57" y="241">400</text>
+            <text x="527.86" y="241">600</text>
+          </g>
+        </svg>
+        <p class="chart-note">The comparison keeps weekly capacity constant and changes only the ordering of visits.</p>
+      </figure>
+      <div class="case-table-wrap">
+        <table class="case-table">
+          <caption>Evidence behind the tradeoff</caption>
+          <thead><tr><th scope="col">Question</th><th scope="col">Holdout result</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Does text add to structured history?</th><td>29 more captured failures, or +1.40 per 100 slots (95% interval +0.35 to +2.48).</td></tr>
+            <tr><th scope="row">What does full ZIP reservation trade away?</th><td>64 captures versus unconstrained ranking. The maximum selection-rate gap across eligible known ZIPs narrowed from 46.3 to 7.9 points.</td></tr>
+            <tr><th scope="row">Did predicted risk match outcomes?</th><td>Mean predicted risk was 28.17%, compared with a 22.63% observed failure rate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="design-heading">
+      <p class="section-label">Study design</p>
+      <h2 id="design-heading">Score each week using earlier inspection records.</h2>
+      <div class="case-grid case-detail-grid">
+        <article class="surface prose">
+          <h3>Point-in-time features</h3>
+          <p>A backward join restricts features to inspection dates before the weekly cutoff. The 14-day buffer approximates record availability, with 0- and 30-day sensitivity checks. The most recent eligible historical narrative supplies the text features.</p>
+        </article>
+        <article class="surface prose">
+          <h3>Temporal holdout</h3>
+          <p>The models fit on 2020–22, calibrate on 2023, use 2024 for model selection and evaluate on the 2025 holdout. Vocabulary and inverse document frequencies come from fitting-period documents.</p>
+        </article>
+        <article class="surface prose">
+          <h3>Prediction and policy</h3>
+          <p>The comparison uses calibrated logistic models with and without narrative features. Average precision was 0.3173 with text and 0.3049 with structured history. Paired moving blocks of weeks quantify historical policy-yield uncertainty.</p>
+        </article>
+        <article class="surface prose">
+          <h3>Geographic reservation</h3>
+          <p>A reservation allocates slots to prior-ZIP groups in proportion to their share of the weekly roster. The analysis reports known-ZIP selection shares, with a separate audit for visits without qualifying history.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="systems-heading">
+      <p class="section-label">Implementation</p>
+      <h2 id="systems-heading">From a public extract to an aggregate comparison</h2>
+      <ol class="case-pipeline" aria-label="Data and analysis pipeline">
+        <li><strong>Extract</strong><span>131,318 Chicago inspection records and a source digest</span></li>
+        <li><strong>Build history</strong><span>Weekly cutoff, structured features and narrative TF-IDF</span></li>
+        <li><strong>Validate</strong><span>Separate fit, calibration, selection and holdout periods</span></li>
+        <li><strong>Replay</strong><span>Matched slots, block intervals and aggregate ZIP diagnostics</span></li>
+      </ol>
+      <div class="prose case-intro">
+        <p>A fresh download reproduced the raw-source digest and aggregate analysis. Seven Python tests check source and replay logic, including lag, split boundaries and allocation limits. The public demo shows aggregate results with business identifiers and raw notes kept out of the published dataset.</p>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="limits-heading">
+      <p class="section-label">Limits and next validation</p>
+      <h2 id="limits-heading">Audit real coverage and recalibrate fresh probabilities.</h2>
+      <div class="prose case-intro">
+        <p>The candidate list contains completed inspections with known outcomes. Historical reordering leaves each result fixed, so the study estimates capture in that sample. A live policy could change visit timing and what inspectors observe. The ZIP gap describes selection rates for eligible groups in the observed cohort.</p>
+        <p>Start with a complete eligibility roster, an audit of establishments without inspection history, and a representative calibration period. Shadow-score alongside existing operations and log overrides. Plan a prospective evaluation before changing dispatch.</p>
+        <p>The project was developed with AI assistance using official public data. <a href="https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5/about">Chicago Food Inspections dataset</a></p>
+      </div>
+      <div class="case-actions"><a class="button secondary" href="activation.html">Next case study · Agreement Activation Lab</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell case-footer"><a href="../index.html">Ethan Lefkowitz</a><a href="../index.html#contact">Get in touch</a></div></footer>
+</body>
+</html>

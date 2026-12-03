@@ -1,150 +1,131 @@
-<!DOCTYPE HTML>
-<!--
-	Astral by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Ethan Lefkowitz | Data Science Portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ethan Lefkowitz’s product data science portfolio. Case studies in experimentation, causal inference and decision support.">
+  <meta property="og:title" content="Ethan Lefkowitz | Product Data Science">
+  <meta property="og:description" content="Experiments, causal inference and decision support. Explore two case studies and their reproducible evidence.">
+  <meta property="og:url" content="https://ethanlefkowitz.com/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://ethanlefkowitz.com/">
+  <link rel="icon" href="data:,">
+  <title>Ethan Lefkowitz | Product Data Science</title>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/portfolio.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">Ethan Lefkowitz</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle hidden>Theme</button>
+      </nav>
+    </div>
+  </header>
 
-		<!-- Wrapper-->
-			<div id="wrapper">
+  <main id="main" class="shell" tabindex="-1">
+    <section class="home-hero" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow">Product data science</p>
+        <h1 id="intro-title">Product decisions<br class="hero-break"> grounded in <em>evidence.</em></h1>
+        <p class="lede">I’m Ethan Lefkowitz, a Business Analytics graduate student at the University of North Florida. I’m focused on experimentation, causal inference, growth, and monetization.</p>
+        <div class="actions">
+          <a class="button" href="#projects">Explore projects</a>
+          <a class="button secondary" href="resume.html">View résumé</a>
+        </div>
+      </div>
 
-				<!-- Nav -->
-<nav id="nav">
-    <a href="#" class="icon solid fa-home">
-        <span>Home</span>
-    </a>
+      <aside class="hero-evidence" aria-labelledby="evidence-title">
+        <div class="hero-evidence-top">
+          <p class="eyebrow">From the activation study</p>
+          <p class="decision-chip">Hold rollout</p>
+        </div>
+        <p class="hero-stat">+4.47 <small>pp</small></p>
+        <h2 id="evidence-title">First agreement completion</h2>
+        <p class="hero-ci">95% interval +3.45 to +5.48 pp</p>
+        <figure class="hero-plot">
+          <div class="hero-track" aria-hidden="true">
+            <span class="hero-zero"></span><span class="hero-range"></span><span class="hero-point"></span>
+          </div>
+          <figcaption><span>0</span><span>+3 pp</span><span>+6 pp</span></figcaption>
+        </figure>
+        <div class="hero-note">Synthetic experiment · 64,000 workspaces</div>
+      </aside>
+    </section>
 
-    <a href="#work" class="icon solid fa-user">
-        <span>About</span>
-    </a>
+    <section class="home-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Project case studies</h2>
+        <p>A randomized product experiment and a public-data analysis for municipal inspection teams.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <p class="project-type">Randomized experiment <span>Synthetic data</span></p>
+          <h3><a href="projects/activation.html">Agreement Activation Lab</a></h3>
+          <p>Should a product team roll out guided setup if more workspaces complete an agreement but support demand might rise?</p>
+          <div class="project-result">
+            <strong>+4.47 pp</strong>
+            <span>Activation gain in simulation. The support guardrail kept the rollout on hold.</span>
+          </div>
+          <div class="project-actions">
+            <a class="case-link" href="projects/activation.html">Read case study<span class="visually-hidden"> — Agreement Activation Lab</span></a>
+            <a class="soft-link" href="demos/activation.html">Open demo<span class="visually-hidden"> — Agreement Activation Lab</span></a>
+          </div>
+        </article>
 
-    <a href="#projects" class="icon solid fa-folder">
-        <span>Projects</span>
-    </a>
+        <article class="project-card inspection-card">
+          <p class="project-type">Predictive modeling <span>Chicago public data</span></p>
+          <h3><a href="projects/inspection.html">Municipal Inspection Priority</a></h3>
+          <p>Could historical inspection notes improve which visits come first when a team has limited capacity?</p>
+          <div class="project-result">
+            <strong>691 vs. 474</strong>
+            <span>Recorded failures captured in the same 2,069 slots in a 2025 replay.</span>
+          </div>
+          <div class="project-actions">
+            <a class="case-link" href="projects/inspection.html">Read case study<span class="visually-hidden"> — Municipal Inspection Priority</span></a>
+            <a class="soft-link" href="demos/inspection.html">Open demo<span class="visually-hidden"> — Municipal Inspection Priority</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="credit-note">Both case studies were developed with AI assistance. Each documents its data, methods, and limitations.</p>
+    </section>
 
-    <a href="#contact" class="icon solid fa-envelope">
-        <span>Contact</span>
-    </a>
-</nav>
+    <section class="home-section about-section" id="work" aria-labelledby="about-title">
+      <div id="about"></div>
+      <div class="profile">
+        <figure class="portrait"><img src="images/me.jpg" width="1254" height="1254" alt="Ethan Lefkowitz" loading="lazy" decoding="async"></figure>
+        <div>
+          <p class="section-label">About</p>
+          <h2 id="about-title">A business background<br> with a quantitative focus.</h2>
+          <p class="about-summary">My background is in Business Intelligence at the University of North Florida, where I’m also pursuing an M.S. in Business Analytics, expected in 2027. I founded the Osprey Analytics and Intelligence Society at UNF.</p>
+          <a class="case-link" href="resume.html">View experience and education</a>
+        </div>
+      </div>
+      <div class="experience-grid">
+        <article><h3>W.B. Mason</h3><p class="role">Quotes &amp; Analytics · July 2026–present</p><p>I support enterprise quotations and helped integrate AI-assisted workflows to streamline processing.</p></article>
+        <article><h3>Bargain Boxes</h3><p class="role">Founder and owner · January 2024–present</p><p>I operate a wholesale jewelry box business, including logistics, accounting, marketing, and sales.</p></article>
+      </div>
+    </section>
 
-				<!-- Main -->
-					<div id="main">
+    <section class="contact-bar" id="contact" aria-labelledby="contact-title">
+      <div><p class="section-label">Contact</p><h2 id="contact-title">Get in touch</h2></div>
+      <ul class="contact-links">
+        <li><a href="mailto:ethanplefkowitz@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/ethanplefkowitz/">LinkedIn</a></li>
+        <li><a href="https://github.com/Ethanpeterl">GitHub</a></li>
+        <li><a href="resume.html">Résumé</a></li>
+      </ul>
+    </section>
+  </main>
 
-						<!-- Me -->
-							<article id="home" class="panel intro">
-								<header>
-									<h1>Ethan Lefkowitz</h1>
-									<p>Product Data Scientist | Open Source, Open Mind</p>
-								</header>
-								<a href="#work" class="jumplink pic">
-									<span class="arrow icon solid fa-chevron-right"><span>See my work</span></span>
-									<img src="images/me.jpg" alt="" />
-								</a>
-							</article>
-
-						<!-- About -->
-<article id="work" class="panel">
-    <header>
-        <h2>About Me</h2>
-    </header>
-
-    <p>
-        I'm Ethan Lefkowitz, a business analytics graduate student
-        at the University of North Florida with multifaceted experience in
-        LLMs, AGILE, SQL, Pricing, Management and more.
-    </p>
-<p>
-    <a href="RESUME-LEFKOWITZ-2027" target="_blank"
-       rel="noopener noreferrer">
-        View my résumé
-    </a>
-</p>
-    <h3>Education</h3>
-    <p>
-        University of North Florida<br>
-        M.S. in Business Analytics, expected 2027<br>
-        Bachelor's in Business Intelligence, 2026
-    </p>
-
-    <h3>Experience</h3>
-    <p>
-        <strong>W.B. Mason</strong><br>
-        Analytics &amp; Quotes
-    </p>
-
-    <p>
-        <strong>Chastain Jewelers</strong><br>
-        Sales Lead / Keyholder
-    </p>
-
-    <p>
-        <strong>Bargain Boxes</strong><br>
-        Owner
-    </p>
-
-    <h3>Leadership</h3>
-    <p>
-        Founder, Osprey Analytics and Intelligence Society
-    </p>
-</article>
-
-<!-- Projects -->
-<article id="projects" class="panel">
-    <header>
-        <h2>Projects</h2>
-    </header>
-
-    <p>
-        I'm developing projects focused on analytics,
-        business decisions, and product insights.
-        Check back for updates.
-    </p>
-</article>
-						<!-- Contact -->
-							<article id="contact" class="panel">
-								<header>
-									<h2>Contact Me</h2>
-								</header>
-								<form action="#" method="post">
-									<p>
-    <a href="mailto:ethanplefkowitz@gmail.com">Email me</a>
-</p>
-
-<p>
-    <a href="www.linkedin.com/in/ethanplefkowitz" target="_blank"
-       rel="noopener noreferrer">
-        Connect with me on LinkedIn
-    </a>
-</p>
-								</form>
-							</article>
-
-					</div>
-
-				<!-- Footer -->
-					<div id="footer">
-						<ul class="copyright">
-							<li>&copy; Untitled.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Ethan Lefkowitz</span>
+      <span>Original template <a href="https://html5up.net/astral">Astral by HTML5 UP</a></span>
+    </div>
+  </footer>
+</body>
 </html>
