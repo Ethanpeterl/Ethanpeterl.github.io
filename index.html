@@ -20,7 +20,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="index.html">Ethan Lefkowitz</a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="resume.html">Résumé</a><a href="#contact">Contact</a>
         <button class="theme-toggle" type="button" data-theme-toggle hidden>Theme</button>
       </nav>
     </div>
@@ -30,49 +30,40 @@
     <section class="home-hero" aria-labelledby="intro-title">
       <div class="intro-copy">
         <p class="eyebrow">Product data science</p>
-        <h1 id="intro-title">Product decisions<br class="hero-break"> grounded in <em>evidence.</em></h1>
-        <p class="lede">I’m Ethan Lefkowitz, a Business Analytics graduate student at the University of North Florida. I’m focused on experimentation, causal inference, growth, and monetization.</p>
+        <h1 id="intro-title">Product decisions,<br class="hero-break"> tested with <em>data.</em></h1>
+        <p class="lede">I’m Ethan Lefkowitz, a Business Analytics graduate student at the University of North Florida and a pricing-focused Quotes Specialist at W.B. Mason. My portfolio focuses on experiments, causal inference, and decision support.</p>
         <div class="actions">
           <a class="button" href="#projects">Explore projects</a>
           <a class="button secondary" href="resume.html">View résumé</a>
         </div>
       </div>
 
-      <aside class="hero-evidence" aria-labelledby="evidence-title">
-        <div class="hero-evidence-top">
-          <p class="eyebrow">From the activation study</p>
-          <p class="decision-chip">Hold rollout</p>
-        </div>
-        <p class="hero-stat">+4.47 <small>pp</small></p>
-        <h2 id="evidence-title">First agreement completion</h2>
-        <p class="hero-ci">95% interval +3.45 to +5.48 pp</p>
-        <figure class="hero-plot">
-          <div class="hero-track" aria-hidden="true">
-            <span class="hero-zero"></span><span class="hero-range"></span><span class="hero-point"></span>
-          </div>
-          <figcaption><span>0</span><span>+3 pp</span><span>+6 pp</span></figcaption>
-        </figure>
-        <div class="hero-note">Synthetic experiment · 64,000 workspaces</div>
-      </aside>
+      <figure class="portrait">
+        <img src="images/me.jpg" width="1254" height="1254" alt="Portrait of Ethan Lefkowitz" fetchpriority="high" decoding="async">
+        <figcaption><strong>University of North Florida</strong><span>M.S. in Business Analytics · Expected 2027</span></figcaption>
+      </figure>
     </section>
 
     <section class="home-section" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
-        <h2 id="projects-title">Project case studies</h2>
-        <p>A randomized product experiment and a public-data analysis for municipal inspection teams.</p>
+        <h2 id="projects-title">Selected projects</h2>
+        <p>A product rollout decision and an inspection prioritization decision, each with reproducible results.</p>
       </div>
       <div class="project-grid">
         <article class="project-card">
           <p class="project-type">Randomized experiment <span>Synthetic data</span></p>
           <h3><a href="projects/activation.html">Agreement Activation Lab</a></h3>
           <p>Should a product team roll out guided setup if more workspaces complete an agreement but support demand might rise?</p>
-          <div class="project-result">
-            <strong>+4.47 pp</strong>
-            <span>Activation gain in simulation. The support guardrail kept the rollout on hold.</span>
-          </div>
+          <figure class="project-evidence activation-evidence">
+            <div class="evidence-stat"><strong>+4.47 pp</strong><span>14-day activation</span></div>
+            <div class="effect-track" aria-hidden="true"><span class="effect-interval"></span><span class="effect-point"></span></div>
+            <div class="effect-axis" aria-hidden="true"><span>0</span><span>+6 pp</span></div>
+            <figcaption>95% CI +3.45 to +5.48 pp. Support uncertainty kept the simulated rollout on hold.</figcaption>
+          </figure>
+          <p class="project-proof">Snowflake matched DuckDB across 64,000 synthetic workspaces.</p>
           <div class="project-actions">
             <a class="case-link" href="projects/activation.html">Read case study<span class="visually-hidden"> — Agreement Activation Lab</span></a>
-            <a class="soft-link" href="demos/activation.html">Open demo<span class="visually-hidden"> — Agreement Activation Lab</span></a>
+            <a class="soft-link" href="https://ethanlefkowitz.com/agreement-activation-lab/">Open demo<span class="visually-hidden"> — Agreement Activation Lab</span></a>
           </div>
         </article>
 
@@ -80,33 +71,52 @@
           <p class="project-type">Predictive modeling <span>Chicago public data</span></p>
           <h3><a href="projects/inspection.html">Municipal Inspection Priority</a></h3>
           <p>Could historical inspection notes improve which visits come first when a team has limited capacity?</p>
-          <div class="project-result">
-            <strong>691 vs. 474</strong>
-            <span>Recorded failures captured in the same 2,069 slots in a 2025 replay.</span>
-          </div>
+          <figure class="project-evidence inspection-evidence">
+            <div class="capture-comparison">
+              <span>Model ranking</span><span class="capture-bar capture-model" aria-hidden="true"></span><strong>691</strong>
+              <span>Visit-date order</span><span class="capture-bar capture-baseline" aria-hidden="true"></span><strong>474</strong>
+            </div>
+            <figcaption>Recorded failures captured in the same 2,069 slots in a historical Chicago replay.</figcaption>
+          </figure>
+          <p class="project-proof">Databricks matched Python’s selections in 1,224 weekly comparisons.</p>
           <div class="project-actions">
             <a class="case-link" href="projects/inspection.html">Read case study<span class="visually-hidden"> — Municipal Inspection Priority</span></a>
-            <a class="soft-link" href="demos/inspection.html">Open demo<span class="visually-hidden"> — Municipal Inspection Priority</span></a>
+            <a class="soft-link" href="https://ethanlefkowitz.com/municipal-inspection-priority/">Open demo<span class="visually-hidden"> — Municipal Inspection Priority</span></a>
           </div>
         </article>
       </div>
-      <p class="credit-note">Both case studies were developed with AI assistance. Each documents its data, methods, and limitations.</p>
+      <p class="credit-note">Both case studies were developed with AI assistance.</p>
     </section>
 
     <section class="home-section about-section" id="work" aria-labelledby="about-title">
       <div id="about"></div>
-      <div class="profile">
-        <figure class="portrait"><img src="images/me.jpg" width="1254" height="1254" alt="Ethan Lefkowitz" loading="lazy" decoding="async"></figure>
-        <div>
-          <p class="section-label">About</p>
-          <h2 id="about-title">A business background<br> with a quantitative focus.</h2>
-          <p class="about-summary">My background is in Business Intelligence at the University of North Florida, where I’m also pursuing an M.S. in Business Analytics, expected in 2027. I founded the Osprey Analytics and Intelligence Society at UNF.</p>
-          <a class="case-link" href="resume.html">View experience and education</a>
-        </div>
+      <div class="section-head">
+        <h2 id="about-title">Experience</h2>
+        <a class="case-link" href="resume.html">View full résumé</a>
       </div>
       <div class="experience-grid">
-        <article><h3>W.B. Mason</h3><p class="role">Quotes &amp; Analytics · July 2026–present</p><p>I support enterprise quotations and helped integrate AI-assisted workflows to streamline processing.</p></article>
-        <article><h3>Bargain Boxes</h3><p class="role">Founder and owner · January 2024–present</p><p>I operate a wholesale jewelry box business, including logistics, accounting, marketing, and sales.</p></article>
+        <article>
+          <p class="role">July 2026–present · Jacksonville, FL</p>
+          <h3>W.B. Mason</h3>
+          <p class="experience-title">Quotes Specialist (Pricing Analysis)</p>
+          <p>I handle about $3 million in monthly enterprise quote volume and have integrated AI-assisted workflows to streamline quote processing.</p>
+        </article>
+        <article>
+          <p class="role">January 2024–present · Saint Johns, FL</p>
+          <h3>Bargain Boxes</h3>
+          <p class="experience-title">Founder and owner</p>
+          <p>I founded and operate a wholesale jewelry box business, managing logistics, accounting, marketing, and sales. The business has generated about $30,000 in net profit.</p>
+        </article>
+      </div>
+      <div class="profile-notes">
+        <div>
+          <h3>Education</h3>
+          <p>University of North Florida · M.S. in Business Analytics, expected 2027 · Bachelor’s in Business Intelligence, 2026</p>
+        </div>
+        <div>
+          <h3>Leadership</h3>
+          <p>Founded the Osprey Analytics and Intelligence Society at UNF in December 2025.</p>
+        </div>
       </div>
     </section>
 

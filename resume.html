@@ -16,7 +16,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="index.html">Ethan Lefkowitz</a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+        <a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="resume.html" aria-current="page">Résumé</a><a href="index.html#contact">Contact</a>
         <button class="theme-toggle" type="button" data-theme-toggle hidden>Theme</button>
       </nav>
     </div>
@@ -26,35 +26,76 @@
       <p class="eyebrow print-hide">Résumé</p>
       <h1 id="resume-title">Ethan Lefkowitz</h1>
       <p class="lede">Business Analytics graduate student focused on product experimentation and causal inference</p>
-      <p class="resume-links"><a href="mailto:ethanplefkowitz@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ethanplefkowitz/">LinkedIn</a> · <a href="https://github.com/Ethanpeterl">GitHub</a> · <a href="https://ethanlefkowitz.com/">Portfolio</a></p>
+      <p class="resume-links"><a href="mailto:ethanplefkowitz@gmail.com">ethanplefkowitz@gmail.com</a> · <a href="https://www.linkedin.com/in/ethanplefkowitz/">LinkedIn</a> · <a href="https://github.com/Ethanpeterl">GitHub</a> · <a href="https://ethanlefkowitz.com/">Portfolio</a></p>
       <div class="actions print-hide"><a class="button" href="RESUME-LEFKOWITZ-2027.pdf">Download PDF</a></div>
     </section>
-    <section class="resume-section" aria-labelledby="education-title">
+    <section class="resume-section resume-education" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
-      <h3>University of North Florida</h3>
-      <p>M.S., Business Analytics · Expected 2027</p>
-      <p>Bachelor’s degree, Business Intelligence · 2026</p>
-      <p>Coursework in applied econometrics, data science programming, decision-making with data, and digital marketing analytics.</p>
+      <article>
+        <h3>University of North Florida</h3>
+        <p>M.S. in Business Analytics · Expected 2027</p>
+        <p>Bachelor’s in Business Intelligence · 2026</p>
+        <p>Coursework in Programming for Data Science, Making Decisions with Data, Applied Econometrics, and Digital Marketing Analytics.</p>
+      </article>
+      <article>
+        <h3>Professional development</h3>
+        <p>Stanford Online · Building Better Products with Data and Experimentation</p>
+        <p>Harvard Business Impact · Agile Project Management</p>
+      </article>
     </section>
     <section class="resume-section" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
-      <article><h3>W.B. Mason · Quotes &amp; Analytics</h3><p>Jacksonville, Florida · July 2026–present</p><p>Supports enterprise quotes and helped integrate AI-assisted workflows to streamline quote processing.</p></article>
-      <article><h3>Bargain Boxes · Founder and owner</h3><p>Saint Johns, Florida · January 2024–present</p><p>Founded and operates a wholesale jewelry box business, covering logistics, accounting, marketing, and sales.</p></article>
+      <article>
+        <h3>W.B. Mason · Quotes Specialist (Pricing Analysis)</h3>
+        <p>Jacksonville, Florida · July 2026–present</p>
+        <p>Handles about $3 million in monthly enterprise quote volume and integrated AI-assisted workflows to streamline quote processing.</p>
+      </article>
+      <article>
+        <h3>Bargain Boxes · Founder and owner</h3>
+        <p>Saint Johns, Florida · January 2024–present</p>
+        <p>Founded a wholesale jewelry box business that generated about $30,000 in net profit. Manages logistics, accounting, marketing, sales, and networking.</p>
+      </article>
     </section>
     <section class="resume-section" aria-labelledby="resume-projects-title">
       <h2 id="resume-projects-title">Portfolio projects</h2>
       <p>AI-assisted case studies with reproducible code, decision memos, and interactive demos.</p>
-      <article><h3><a href="projects/activation.html">Agreement Activation Lab</a></h3><p>Modeled a 2 × 2 randomized study across 64,000 synthetic workspaces. Estimated +4.47 percentage points for first agreement completion. A support guardrail kept the rollout on hold.</p></article>
-      <article><h3><a href="projects/inspection.html">Municipal Inspection Priority</a></h3><p>Evaluated a 2025 Chicago holdout of 8,197 observed visits. In 2,069 replayed slots, structured and narrative history captured 691 recorded failures versus 474 with chronological order.</p></article>
+      <article>
+        <h3><a href="projects/activation.html">Agreement Activation Lab</a> · Python, SQL, dbt, Snowflake</h3>
+        <p>Verified dbt-compiled SQL in Snowflake against DuckDB across 64,000 simulated workspaces. The checklist lifted 14-day activation by 4.47 percentage points, but uncertainty about support demand kept the simulated rollout on hold.</p>
+      </article>
+      <article>
+        <h3><a href="projects/inspection.html">Municipal Inspection Priority</a> · Python, scikit-learn, Databricks, Spark SQL</h3>
+        <p>Matched Python’s exact visit selections in 1,224 weekly policy comparisons on Databricks. In a historical Chicago replay with 2,069 slots, the model surfaced 691 recorded failures versus 474 in visit-date order.</p>
+      </article>
     </section>
     <section class="resume-section" aria-labelledby="leadership-title">
-      <h2 id="leadership-title">Leadership and credentials</h2>
-      <p>Founder, Osprey Analytics and Intelligence Society at the University of North Florida.</p>
-      <p>dbt Analytics Engineering Certification · Microsoft Power BI Data Analyst Associate (PL-300) · Optimizely Feature Experimentation Practitioner Core · DataCamp Data Scientist (Python and SQL)</p>
+      <h2 id="leadership-title">Leadership and awards</h2>
+      <p>Founder, Osprey Analytics and Intelligence Society at UNF · December 2025</p>
+      <p>Salesman of the Year · Chastain Jewelers</p>
+      <p>Eagle Scout and Order of the Arrow · March 2016</p>
+    </section>
+    <section class="resume-section" aria-labelledby="credentials-title">
+      <h2 id="credentials-title">Certifications and training</h2>
+      <div class="resume-pair">
+        <article>
+          <h3>Enterprise platforms</h3>
+          <p>Snowflake SnowPro Core · dbt Analytics Engineering · Databricks Certified Machine Learning Associate</p>
+        </article>
+        <article>
+          <h3>Analytics and experimentation</h3>
+          <p>Tableau Fundamentals · Microsoft PL-300 (Power BI) · Optimizely Feature Experimentation Practitioner Core · DataCamp Data Scientist (Python)</p>
+        </article>
+      </div>
     </section>
     <section class="resume-section" aria-labelledby="tools-title">
       <h2 id="tools-title">Methods and tools</h2>
-      <p>Experimental design, A/B testing, causal inference, regression, SQL, Python, R, dbt, Tableau, DuckDB, SciPy, and Git.</p>
+      <dl class="resume-skills">
+        <div><dt>Statistical methods</dt><dd>A/B testing, causal inference, regression, hypothesis testing, experimental design, cohort analysis, machine learning</dd></div>
+        <div><dt>Languages</dt><dd>SQL, Python, R</dd></div>
+        <div><dt>Python libraries</dt><dd>pandas, SciPy, NumPy, statsmodels, scikit-learn, PySpark</dd></div>
+        <div><dt>Analytics and development</dt><dd>Tableau, Power BI, Optimizely, Git</dd></div>
+        <div><dt>Data platforms and engineering</dt><dd>DuckDB, Snowflake, Databricks, dbt, Fivetran</dd></div>
+      </dl>
     </section>
   </main>
   <footer class="site-footer"><div class="shell footer-inner"><span>Ethan Lefkowitz</span><a href="index.html#contact">Contact</a></div></footer>
